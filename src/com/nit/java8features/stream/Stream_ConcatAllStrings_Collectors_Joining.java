@@ -10,9 +10,9 @@ public class Stream_ConcatAllStrings_Collectors_Joining {
 
 	public static void main(String[] args) {
 
-		
+
 		List<Integer> str=List.of(1,22,3,4);
-		String collect = str.stream().map(String::valueOf).collect(Collectors.joining());
+		final String collect = str.stream().map(String::valueOf).collect(Collectors.joining());
 		System.out.println(collect);
 	}
 

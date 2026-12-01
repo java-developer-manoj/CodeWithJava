@@ -34,7 +34,7 @@ public class ArrayListConstructors {
 		System.out.println(list);
 
 		List<String> list1 = new ArrayList<String>(list);
-		// one argument constructor constructor inside collection.
+		// one argument constructor inside collection.
 
 		list1.add("Sai");
 		list1.add("Banu");

@@ -9,15 +9,12 @@ import java.util.List;
 public class WildCardEntryExamples {
     public static void main(String[] args) {
 
-
-
         List<? extends Number> list = List.of(1, 2, 3);
 
          Number n = list.get(0);
         System.out.println(n);
 
 //    list.add(10);  giving error  ,,we can only read we can't add if we use extends
-
 
         List<? super Number> list1= new ArrayList<>();
         list1.add(11);

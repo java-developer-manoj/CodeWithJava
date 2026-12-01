@@ -15,12 +15,12 @@ interface B {
 	};
 }
 
-class C  implements A, B {
+class C  implements A ,B{
 
 	@Override
 	public void m1() {
 
-		System.out.println();
+		System.out.println(A.x);
 		A.super.m1();
 
 	}

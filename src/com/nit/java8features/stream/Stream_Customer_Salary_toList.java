@@ -19,9 +19,8 @@ public class Stream_Customer_Salary_toList {
 		al.add(new Customer(2,"Praveen",35000.0));
 		al.add(new Customer(6,"Jai",52000.0));
 
-		List<Customer> list = al.stream().filter(cust->cust.salary()>=50000).collect(Collectors.toList());
-		
-		System.out.println(list);
+		final List<String> collect = al.stream().filter(e -> e.salary() >= 50000).map(Customer::name).collect(Collectors.toList());
+		System.out.println(collect);
 	}
 
 }

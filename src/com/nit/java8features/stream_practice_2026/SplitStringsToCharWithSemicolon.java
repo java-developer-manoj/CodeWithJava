@@ -8,7 +8,7 @@ public class SplitStringsToCharWithSemicolon {
     public static void main(String[] args) {
         final List<String> stringList = List.of("hello world", "java stream");
 
-        final String collect = stringList.stream().map(s -> s.replaceAll(" ", "")).flatMap(ss -> Arrays.stream(ss.split(""))).collect(Collectors.joining(","));
+        final String collect = stringList.stream().flatMap(s -> Arrays.stream(s.split(""))).collect(Collectors.joining(","));
         System.out.println(collect);
     }
 }

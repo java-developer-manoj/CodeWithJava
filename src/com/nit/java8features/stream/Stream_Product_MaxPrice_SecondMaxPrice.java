@@ -28,10 +28,10 @@ public class Stream_Product_MaxPrice_SecondMaxPrice {
 		 * stream.sorted((name1,name2)->name1.productName().compareTo(name2.productName(
 		 * ))).collect(Collectors.toList()); System.out.println(collect);
 		 */
-		
-		
-		Optional<Product1> secondHighestProduct = stream.sorted(Comparator.comparing(Product1::productPrice).reversed()).distinct().skip(1).findFirst();
-		System.out.println(secondHighestProduct);
-		
+
+
+		final Product1 product1 = stream.sorted(Comparator.comparing(Product1::productPrice)).skip(1).findFirst().get();
+		System.out.println(product1);
+
 	}
 }

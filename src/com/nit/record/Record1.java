@@ -18,7 +18,7 @@ public class Record1 {
 		Customer c1 = new Customer(1, "Nithin", 2000);
 		Customer c2 = new Customer(2, "Venkatesh", 3000);
 		System.out.println(c1);// to string
-		System.out.println(c1.getClass());// getclass
+		System.out.println(c1.getClass());// get class
 		System.out.println(c1.custId());// getter
 		System.out.println(c1.custName());// getter
 		System.out.println(c1.custBill());// getter

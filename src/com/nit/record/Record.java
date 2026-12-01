@@ -26,10 +26,8 @@ Record already extends java.lang.Record
 
 Java does not support multiple inheritance
  */
-
  record Employee(int empId, String empName){
 	public static int x = 100;
-
 
 	public void check(Employee emp) {
 		if (emp.empId == 1) {

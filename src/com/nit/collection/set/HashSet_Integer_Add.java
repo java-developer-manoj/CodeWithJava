@@ -14,8 +14,6 @@ public class HashSet_Integer_Add {
 		hs.add(15);// 15
 		hs.add(34);// 2
 		hs.add(68);
-
-
 		System.out.println(hs);
 	}
 

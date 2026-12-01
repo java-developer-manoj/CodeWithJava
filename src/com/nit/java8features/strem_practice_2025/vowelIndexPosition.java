@@ -7,11 +7,11 @@ import java.util.stream.IntStream;
 public class vowelIndexPosition {
 
     public static void main(String[] args) {
-        String str = "ganeshkandi";
+        String str = "manojkumarmengani";
         final String[] split = str.split("");
-        final List<Integer> collect = IntStream.range(0, split.length).
-                filter(i -> ".*[aeiouAEIOU].*".contains(split[i])).boxed().collect(Collectors.toList());
-        System.out.println(collect);
+        final List<Integer> integers = IntStream.range(0, str.length()).
+                boxed().filter(i -> "aeiouAEIOU".contains(String.valueOf(str.charAt(i)))).toList();
+        System.out.println(integers);
     }
 
 

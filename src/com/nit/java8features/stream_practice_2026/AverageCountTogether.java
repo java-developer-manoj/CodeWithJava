@@ -9,15 +9,10 @@ public class AverageCountTogether {
         final List<Integer> integerList = List.of(10, 20, 30, 40);
 
         final Map<String, ? extends Number> collect = integerList.stream().collect(Collectors.teeing(
-                Collectors.averagingInt(Integer::intValue),
-                Collectors.counting(),
-                (avg, count) -> Map.of(
-                        "average", avg,
-                        "count", count
-                )
-
-
+                Collectors.counting(), Collectors.averagingInt(Integer::intValue),
+                (count, avg) -> Map.of("count", count, "avg", avg)
         ));
+
         System.out.println(collect);
 
     }

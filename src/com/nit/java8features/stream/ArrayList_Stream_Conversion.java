@@ -9,9 +9,8 @@ public class ArrayList_Stream_Conversion {
 
 		List<String> fruits=Arrays.asList("mango","apple","guava","banana");
 
-		List<String> collect = fruits.stream().map(String::toLowerCase).filter(fru->fru.startsWith("a")).toList();
-		collect.forEach(System.out::println);
-
+		final List<String> list = fruits.stream().filter(s -> s.startsWith("a")).toList();
+		System.out.println(list);
 	}
 
 }

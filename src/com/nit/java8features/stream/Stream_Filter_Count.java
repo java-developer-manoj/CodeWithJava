@@ -1,6 +1,5 @@
 package com.nit.java8features.stream;
 
-import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.function.Function;
 import java.util.stream.Collectors;
@@ -12,15 +11,9 @@ public class Stream_Filter_Count {
 		Stream<String> stream = Stream.of("Manoj", "Nithin", "Venkatesh", "Sai", "Raju","Manoj");
 
 
-		Map<String, Long> countMap = stream.collect(Collectors.groupingBy(Function.identity(),
-				                     LinkedHashMap::new, Collectors.counting()));
-		for(Map.Entry<String ,Long> dup: countMap.entrySet())
-		{
-			if(dup.getValue()>1){
-				System.out.println(dup);
-			}
-		}
-
+		final String key = stream.collect(Collectors.groupingBy(Function.identity(), Collectors.counting())).
+				entrySet().stream().max(Map.Entry.comparingByValue()).get().getKey();
+		System.out.println(key);
 
 	}
 

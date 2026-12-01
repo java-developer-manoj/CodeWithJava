@@ -50,12 +50,12 @@ public class SortByMultipleFields {
 
         //for sorting Ascending
 
-        final List<Employee> collect = employees.stream().sorted(Comparator.comparing(Employee::getAge).thenComparing(Comparator.comparing(Employee::getName))).collect(Collectors.toList());
+        final List<Employee> collect = employees.stream().sorted(Comparator.comparing(Employee::getAge).thenComparing(Employee::getName)).collect(Collectors.toList());
         System.out.println(collect);
 
         //for sorting descending
 
-        final List<Employee> collect1 = employees.stream().sorted(Comparator.comparing(Employee::getAge).thenComparing(Comparator.comparing(Employee::getName)).reversed()).collect(Collectors.toList());
+        final List<Employee> collect1 = employees.stream().sorted(Comparator.comparing(Employee::getAge).thenComparing(Employee::getName).reversed()).collect(Collectors.toList());
         System.out.println(collect1);
 
 

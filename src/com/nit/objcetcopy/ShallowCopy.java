@@ -15,7 +15,7 @@ package com.nit.objcetcopy;
  */
 
 
-class Address {
+class Address{
     String city;
     String state;
 

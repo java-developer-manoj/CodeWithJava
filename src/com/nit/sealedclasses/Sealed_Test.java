@@ -3,7 +3,6 @@ package com.nit.sealedclasses;
 
 sealed abstract  class Vehicle permits  Car,Bike{
 
-
     public void m1(){
         System.out.println("hi");
     };

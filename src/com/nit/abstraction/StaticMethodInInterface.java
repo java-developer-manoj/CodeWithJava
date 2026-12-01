@@ -2,8 +2,8 @@ package com.nit.abstraction;
 
 interface Drawable {
 
-	 static void drawing()// by default public
-	{
+	 static void drawing()// by default public abstract//
+	 {
 		System.out.println("Static method of drawable interface!!");
 	}
 

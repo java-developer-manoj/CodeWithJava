@@ -9,11 +9,9 @@ public class Stream_Average {
 	public static void main(String[] args) {
 		
 		List<Double> value=Arrays.asList(10d,20d,40d,70d);
-		OptionalDouble average = value.stream().mapToDouble(Double::valueOf).average();
+		final OptionalDouble average = value.stream().mapToDouble(Double::doubleValue).average();
 		System.out.println(average.getAsDouble());
 
-
-		
 	}
 
 }

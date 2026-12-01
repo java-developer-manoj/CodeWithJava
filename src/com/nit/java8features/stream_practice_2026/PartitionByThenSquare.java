@@ -9,14 +9,11 @@ public class PartitionByThenSquare {
     public static void main(String[] args) {
         final List<Integer> list = List.of(10, 15, 20, 25, 30);
 
+        final Map<Boolean, List<Integer>> collect = list.stream().collect(Collectors.partitioningBy(num -> num % 2 == 0, Collectors.collectingAndThen(
+                Collectors.toList(),
+                nums -> nums.stream().map(n -> n * n).collect(Collectors.toList())
 
-        final Map<Boolean, List<Integer>> collect = list.stream().collect(Collectors.groupingBy(num -> num % 2 == 0,
-                Collectors.collectingAndThen(
-                        Collectors.toList(),
-                        nums -> nums.stream().map(n -> n * n).toList()
-                )
-
-        ));
+        )));
         System.out.println(collect);
     }
 }

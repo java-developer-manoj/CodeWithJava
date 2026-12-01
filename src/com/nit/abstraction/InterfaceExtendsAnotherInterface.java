@@ -23,7 +23,7 @@ class Show implements Test {
 
 }
 
-public class InterfaceExtendsAnotheInterface {
+public class InterfaceExtendsAnotherInterface {
 
 	public static void main(String[] args) {
 

@@ -1,5 +1,6 @@
 package com.nit.java8features.stream;
 
+import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 public class Stream_DropWhile {
@@ -14,11 +15,11 @@ public class Stream_DropWhile {
 		 */
 		Stream<Integer> stream=Stream.of(1,1,1,2,5,6,7,9,8);
 
-		stream.dropWhile(num->num>2).forEach(n->System.out.println(n));
+		stream.dropWhile(num->num>2).forEach(System.out::println);
 		
 		System.out.println("--------------");
 		stream = Stream.of(15, 8, 7, 9, 5, 6, 7, 8, 9, 10);
-		stream.dropWhile(num -> num > 5).forEach(n->System.out.println(n));
+		stream.dropWhile(num -> num > 5).forEach(System.out::println);
 	}
 
 }

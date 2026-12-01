@@ -16,7 +16,8 @@ public class GroupingByDeptWithTopTwoSalaries {
                 new Employee("Puppy","HR",30000,"Female")
         );
 
-        final Map<String, List<String>> collect = employeeList.stream().collect(Collectors.groupingBy(Employee::getDepartment, Collectors.collectingAndThen(
+        final Map<String, List<String>> collect = employeeList.stream().collect(Collectors.groupingBy(Employee::getDepartment,
+                Collectors.collectingAndThen(
                 Collectors.toList(),
                 employees -> employees.stream().sorted(Comparator.comparing(Employee::getSalary).reversed()).limit(2).map(Employee::getName).toList()
 

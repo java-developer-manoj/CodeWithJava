@@ -15,14 +15,14 @@ public class GroupByDeptAndEmp {
                 new Employee("Raj","HR",25000),
                 new Employee("Ajay","HR",30000)
         );
-        final Map<String, String> collect = employeeList.stream().collect(Collectors.groupingBy(Employee::getDepartment,
-                Collectors.collectingAndThen(
-                        Collectors.toList(),
-                        employees ->
-                                employees.stream().max(Comparator.comparing(Employee::getSalary)).get().getName()
 
-                )
-        ));
+
+        final Map<String, String> collect = employeeList.stream().collect(Collectors.groupingBy(Employee::getDepartment, Collectors.collectingAndThen(
+                Collectors.toList(),
+                employees -> employees.stream().sorted(Comparator.comparing(Employee::getSalary).reversed()).findFirst()
+                        .get().getName()
+
+        )));
         System.out.println(collect);
 
     }

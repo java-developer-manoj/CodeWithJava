@@ -15,9 +15,10 @@ public class DuplicateNameFoundKeepHighestSalaryRecord {
         );
 
         final Map<String, Double> collect = employeeList.stream().collect(Collectors.toMap(
-                Employee::getName,
-                Employee::getSalary,
-               Math::max
+                s -> s.getName(),
+                s -> s.getSalary(),
+                Math::max
+
         ));
         System.out.println(collect);
 

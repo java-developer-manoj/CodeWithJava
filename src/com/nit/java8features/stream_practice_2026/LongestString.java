@@ -7,7 +7,7 @@ import java.util.Optional;
 public class LongestString {
     public static void main(String[] args) {
         final List<String> stringList = List.of("java", "springboot", "microservices", "api");
-        final String max = stringList.stream().max(Comparator.comparing(String::length)).get();
-        System.out.println(max);
+        final String s = stringList.stream().max(Comparator.comparing(String::length)).orElse("");
+        System.out.println(s);
     }
 }

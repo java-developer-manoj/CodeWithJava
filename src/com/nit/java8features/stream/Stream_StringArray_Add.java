@@ -11,7 +11,7 @@ public class Stream_StringArray_Add {
 		Stream<String> stream = Arrays.stream(arr);
 		int sum = stream.mapToInt(Integer::valueOf).sum();
 		 System.out.println(sum);
-		
+
 			/*
 			 * OptionalDouble average = stream.mapToInt(Integer::parseInt).average();
 			 * System.out.println(average);

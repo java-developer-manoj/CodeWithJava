@@ -19,7 +19,6 @@ public class Array_FindUniqeElements {
 
 			}
 			if (count == 1)
-
 				System.out.println(arr[i]);
 
 		}

@@ -1,5 +1,6 @@
 package com.nit.java8features.stream;
 
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -19,9 +20,12 @@ public class Stream_IntegerList_Frequency {
 		map.put("Arun",100);
 		map.put("Jay",300);
 		map.put("Nirbhai",400);
+		final List<Map.Entry<String, Integer>> list = map.entrySet().stream().sorted(Map.Entry.comparingByValue()).toList();
+		System.out.println(list);
 
-		List<Map.Entry<String, Integer>> collect = map.entrySet().stream().sorted(Map.Entry.comparingByValue()).collect(Collectors.toList());
-		System.out.println(collect);
+		final List<Map.Entry<String, Integer>> list1 = map.entrySet().stream().sorted(Map.Entry.<String, Integer>comparingByValue().reversed()).toList();
+		System.out.println(list1);
+
 
 	}
 

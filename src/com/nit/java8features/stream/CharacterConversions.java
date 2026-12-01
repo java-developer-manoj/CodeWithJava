@@ -4,18 +4,21 @@ public class CharacterConversions {
     public static void main(String[] args) {
 
         String str = "StRiNg";
-        StringBuilder result = new StringBuilder();
+        StringBuilder sb = new StringBuilder();
+        for (int i=0;i<str.length();i++){
+             if(Character.isLowerCase(str.charAt(i)))
+             {
+                 final char c = str.charAt(i);
+                 final char upperCase = Character.toUpperCase(c);
+                 sb.append(upperCase);
+             }
+             else {
+                 final char c = str.charAt(i);
+                 final char lowerCase = Character.toLowerCase(c);
+                 sb.append(lowerCase);
+             }
 
-        for (int i=0;i<str.length();i++)
-        {
-            final char c = str.charAt(i);
-            if(Character.isLowerCase(c)){
-                result.append(String.valueOf(c).toUpperCase());
-            }
-            else {
-                result.append(String.valueOf(c).toLowerCase());
-            }
         }
-        System.out.println(result);
+        System.out.println(sb);
     }
 }

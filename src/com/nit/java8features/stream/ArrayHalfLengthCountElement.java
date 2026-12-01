@@ -13,11 +13,8 @@ public class ArrayHalfLengthCountElement {
         arr.add(3);
         arr.add(4);
 
-        final int key = arr.stream().collect(Collectors.groupingBy(Function.identity()
-                        , Collectors.counting())).entrySet().stream().
-                filter(s -> s.getValue() > arr.size() / 2)
-                .map(Map.Entry::getKey).findFirst().get().intValue();
-
-        System.out.println(key);
+        final int value = arr.stream().collect(Collectors.groupingBy(Function.identity(), Collectors.counting()))
+                .entrySet().stream().filter((k) -> k.getValue() > arr.size() / 2).map(Map.Entry::getKey).findFirst().get().intValue();
+        System.out.println(value);
     }
 }

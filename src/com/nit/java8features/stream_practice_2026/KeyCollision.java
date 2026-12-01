@@ -13,8 +13,8 @@ public class KeyCollision {
                 a -> a.charAt(0),
                 Function.identity(),
                 (a, b) -> a + "-" + b
-
         ));
+
         System.out.println(collect);
     }
 }

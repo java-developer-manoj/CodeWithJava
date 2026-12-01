@@ -30,6 +30,9 @@ class Accept<T> {
 		this.x = x;
 	}
 
+	public T getX() {
+		return x;
+	}
 }
 
 public class TypeParameter {

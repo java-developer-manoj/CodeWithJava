@@ -8,12 +8,11 @@ public class Stream_ProductofAllIntegers {
 
 		List<Integer> li = List.of(1, 2, 4, 5);
 
-		Integer product = li.stream().reduce(1,(a,b)->a*b);
-		System.out.println(product);
-		
-		Integer sum = li.stream().reduce(0,(a,b)->a+b);
-		System.out.println(sum);
-		
+		final Integer reduce = li.stream().reduce(1, (a, b) -> a * b);
+		System.out.println(reduce);
+
+		final Integer reduce1 = li.stream().reduce(0, Integer::sum);
+		System.out.println(reduce1);
 	}
 
 }

@@ -9,12 +9,8 @@ public class Stream_SecondHighestWordLength {
 	public static void main(String[] args) {
 		String str = "Iam Learning Stream API In Java";
 
-		String[] s = str.split(" ");
-
-
-		final Optional<String> max = Arrays.stream(s).max(Comparator.comparing(String::length));
-		System.out.println(max.get());
-
+		final String s = Arrays.stream(str.split(" ")).max(Comparator.comparing(String::length)).get();
+		System.out.println(s);
 	}
 
 }

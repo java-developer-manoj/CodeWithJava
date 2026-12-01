@@ -10,8 +10,7 @@ public class Stream_Peek_Map {
 
 		Stream<String> numbers = Stream.of("Apple", "Mango", "Grapes", "Kiwi", "pomogranate");
 
-		List<Integer> collect = numbers.peek(str -> System.out.println(str.toUpperCase()))
-				.map(String::length).collect(Collectors.toList());
+		final List<Integer> collect = numbers.peek(s -> System.out.println(s.toUpperCase())).map(String::length).collect(Collectors.toList());
 
 		System.out.println(collect);
 	}

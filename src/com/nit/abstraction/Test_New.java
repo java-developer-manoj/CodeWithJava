@@ -6,12 +6,12 @@ record Shoaib(int id,String name){
 }
 
 class Outer {
-    int x = 10;
+   static int x = 10;
     class Inner {
-        int x = 20;
+      static  int x = 20;
         void show() {
             System.out.println(x);
-            System.out.println(new Outer().x);
+            System.out.println(x);
         }
     }
 }
@@ -34,9 +34,10 @@ int x=2000;
 
 public class Test_New {
 
+
     public static void main(String[] args) {
 
-        final Testt.Hii hii = new Testt().new Hii();
+        final Testt.Hii hii =  new Testt().new Hii();
         hii.m1();
 
     }

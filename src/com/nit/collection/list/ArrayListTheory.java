@@ -17,8 +17,7 @@ public class ArrayListTheory {
 		 * 
 		 * it is a dynamically growable array.
 		 * 
-		 * The initial capacity of array list is 10.The new capacity can be calculated
-		 * by below formula. newCapacity=(currentCapacity*3/2)+1
+		 * The initial capacity of array list is 10.The next capacity is the 1.5 times of its old capacity
 		 * 
 		 * All the methods inside array list are not synchronized.multiple  threads can
 		 * entered inside this methods.

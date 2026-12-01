@@ -14,15 +14,11 @@ public class GroupByDeptAndGenderAndAveragePerGender {
                 new Employee("Maggy","HR",40000,"Female")
         );
 
-        final Map<String, Map<String, Double>> collect = employeeList.stream().collect(Collectors.groupingBy(Employee::getDepartment,
-                Collectors.collectingAndThen(
+        final Map<String, Map<String, Double>> collect = employeeList.stream().collect(Collectors.groupingBy(
+                Employee::getDepartment, Collectors.collectingAndThen(
                         Collectors.toList(),
-
-                        employees -> employees.stream().collect(Collectors.groupingBy(Employee::getGender, LinkedHashMap::new, Collectors.averagingDouble(Employee::getSalary)))
-
-
-                )
-        ));
+                        employees -> employees.stream().collect(Collectors.groupingBy(Employee::getGender, Collectors.averagingDouble(Employee::getSalary)))
+                )));
         System.out.println(collect);
 
     }

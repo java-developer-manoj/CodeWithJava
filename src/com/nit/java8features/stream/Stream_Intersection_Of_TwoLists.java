@@ -8,8 +8,9 @@ public class Stream_Intersection_Of_TwoLists {
 
 		List<String> list1 = List.of("apple", "banana", "mango", "orange");
 		List<String> list2 = List.of("apple", "guava", "mango", "orange");
-		list1.stream().filter(list2::contains).forEach(System.out::println);
 
+		final List<String> list = list1.stream().filter(list1::contains).toList();
+		System.out.println(list);
 	}
 
 }

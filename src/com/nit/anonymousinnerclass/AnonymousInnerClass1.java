@@ -2,7 +2,7 @@ package com.nit.anonymousinnerclass;
 
 
 class Outer {
-	public static int x = 10;
+	public static  int x = 10;
 
 	  class Inner {
 		  void show() {

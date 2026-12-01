@@ -1,20 +1,27 @@
 package com.nit.java8features.strem_practice_2025;
 
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
 
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 
-@Data
-@NoArgsConstructor
-@AllArgsConstructor
+
 class Transaction {
     String date;
     Double amount;
 
+    public Transaction(String date, Double amount) {
+        this.date = date;
+        this.amount = amount;
+    }
+
+    public Double getAmount() {
+        return amount;
+    }
+
+    public String getDate() {
+        return date;
+    }
 }
 
 public class TransactionEachDayAmount {

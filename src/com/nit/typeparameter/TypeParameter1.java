@@ -1,19 +1,25 @@
 package com.nit.typeparameter;
 
-import lombok.Getter;
-import lombok.Setter;
+
 
 record Company(String companyName, String companyLocation) {
 
 }
 
-@Setter
-@Getter
+
 class Apply<T> {
 	public T val;
 
 	public Apply(T val) {
 		super();
+		this.val = val;
+	}
+
+	public T getVal() {
+		return val;
+	}
+
+	public void setVal(T val) {
 		this.val = val;
 	}
 

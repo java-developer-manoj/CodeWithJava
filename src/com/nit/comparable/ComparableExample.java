@@ -1,6 +1,5 @@
 package com.nit.comparable;
 
-import org.jetbrains.annotations.NotNull;
 
 import java.util.Arrays;
 import java.util.Collections;
@@ -16,7 +15,7 @@ class Employee implements Comparable<Employee> {
     }
 
     @Override
-    public int compareTo(@NotNull Employee o) {
+    public int compareTo( Employee o) {
         return Integer.compare(this.empId, o.empId);
     }
 

@@ -24,7 +24,7 @@ public class CoVariant_1 {
 		Bird b = new Bird();
 		b.fly();
 		Bird b1 = new Peacock();
-		b1.fly()
+		b1.fly();
 
 	}
 

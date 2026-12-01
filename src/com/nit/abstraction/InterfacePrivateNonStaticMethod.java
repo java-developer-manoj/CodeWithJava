@@ -2,7 +2,7 @@ package com.nit.abstraction;
 
 interface L {
 
-	private void nonStaticMethod() {
+	static void nonStaticMethod() {
 		System.out.println("Non Static method!!");
 	}
 

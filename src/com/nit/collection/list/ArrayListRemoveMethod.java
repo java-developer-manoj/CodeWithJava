@@ -27,8 +27,13 @@ public class ArrayListRemoveMethod {
 		System.out.println(al.size());
 		al.forEach(System.out::println);
 
-		
-		
+		ArrayList<Integer> a = new ArrayList<>();
+
+		a.add(10);
+		a.add(20);
+		a.add(30);
+		a.forEach(System.out::println);
+
 	}
 
 }
